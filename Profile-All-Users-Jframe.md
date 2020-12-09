@@ -1,4 +1,4 @@
-Since we have 3 elements in the shopper project, the customer, and the Stylist, we will need three personal files. These Jframes will appear for each element of the project, which is its interface that he can edit on.
+Since we have 3 elements in the project: the shopper, customer, and the Stylist, we will need three Profile Jframs. These Jframes will appear for each element of the project, which is its interface that he can edit on.
 
 ***Note :**
 It appears in the File menu, which contains:

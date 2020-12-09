@@ -21,8 +21,7 @@ fifth interface shows the all Stylelist registered in the program.
 sixth and seventh interface for orders for personal shopper, one for in progressing and another for complete orders.
 
 
-https://www.up4.cc/2020-12/160755138367541.png
-
+<a href="https://mrkzgulfup.com/" target="_blank" title="مركز الخليج"><img alt="مركز الخليج" border="0" src="https://mrkzgulfup.com/uploads/160755151601981.png" /></a>
 https://www.up4.cc/2020-12/160755138403512.png
 
 [url=https://www.up4.cc/][img]https://www.up4.cc/2020-12/160755138415013.png[/img][/url]

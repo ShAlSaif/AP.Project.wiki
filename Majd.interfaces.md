@@ -21,9 +21,8 @@ fifth interface shows the all Stylelist registered in the program.
 sixth and seventh interface for orders for personal shopper, one for in progressing and another for complete orders.
 
 
-[url=https://i.top4top.io/p_1804e49251.png][img]https://i.top4top.io/s_1804e49251.png[/img][/url] 
+https://www.up4.cc/2020-12/160755138367541.png
 
-[url=https://j.top4top.io/p_1804cv0ck2.png][img]https://j.top4top.io/s_1804cv0ck2.png[/img][/url]
+https://www.up4.cc/2020-12/160755138403512.png
 
-[url=https://k.top4top.io/p_1804fh0aw3.png][img]https://k.top4top.io/s_1804fh0aw3.png[/img][/url]
- 
+https://www.up4.cc/2020-12/160755138415013.png 
